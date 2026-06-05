@@ -1,0 +1,102 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e8e8e8;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 50px 40px;
+  width: 360px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.icon-wrapper {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 24px;
+}
+
+.icon-wrapper .fa-envelope {
+  font-size: 64px;
+  color: #1e8c5e;
+}
+
+.icon-wrapper .fa-circle-check {
+  position: absolute;
+  bottom: -4px;
+  right: -10px;
+  font-size: 26px;
+  color: #1e8c5e;
+  background: #fff;
+  border-radius: 50%;
+}
+
+h2 {
+  font-size: 20px;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+}
+
+p {
+  font-size: 14px;
+  color: #888;
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+p span {
+  display: block;
+  color: #555;
+}
+
+#otp-container {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.otp-digit {
+  width: 64px;
+  height: 72px;
+  border: 2px solid #1e8c5e;
+  border-radius: 10px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #1e8c5e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background-color: #1e8c5e;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+button:hover {
+  background-color: #176e4a;
+}

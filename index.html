@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OTP Generator</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="./style.css">
+  
+</head>
+<body>
+
+<div class="card">
+  <div class="icon-wrapper">
+    <i class="fa-solid fa-envelope"></i>
+    <i class="fa-solid fa-circle-check"></i>
+  </div>
+
+  <h2>Please check your email</h2>
+  <p>
+    We've sent a code to
+    <span>javascript@geeks.kg</span>
+  </p>
+
+  <div id="otp-container"></div>
+
+  <button onclick="generateOTP()">
+    <i class="fa-solid fa-rotate-right"></i>
+    Refresh
+  </button>
+</div>
+<script src="./app.js"></script>
+</body>
+</html>
