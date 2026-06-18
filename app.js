@@ -1,17 +1,22 @@
-
-function generateOTP() {
-  const container = document.getElementById('otp-container');
-
-  container.innerHTML = '';
-
-  const code = Math.floor(1000 + Math.random() * 9000).toString();
-
-  for (let i = 0; i < code.length; i++) {
-    const div = document.createElement('div');
-    div.classList.add('otp-digit');
-    div.textContent = code[i];
-    container.appendChild(div);
-  }
+var states = {
+  red:    { cls: 'red-on',    color: '#e53030', text: 'СТОЙ' },
+  yellow: { cls: 'yellow-on', color: '#f0a500', text: 'ЖДИ'  },
+  green:  { cls: 'green-on',  color: '#22cc44', text: 'ИДИ'  }
+};
+function syncHeight() {
+  var lb = document.getElementById('light-box');
+  var mb = document.getElementById('msg-box');
+  mb.style.height = lb.offsetHeight + 'px';
 }
-
-generateOTP();
+function setLight(name) {
+  ['red','yellow','green'].forEach(function(id) {
+    document.getElementById(id).className = 'light';
+  });
+  document.getElementById(name).classList.add(states[name].cls);
+  var msg = document.getElementById('msg');
+  msg.style.color = states[name].color;
+  msg.textContent = states[name].text;
+}
+setLight('green');
+syncHeight();
+window.addEventListener('resize', syncHeight);
